@@ -1,60 +1,95 @@
-* SPRINT REVIEW IS NOT A SPRINT DEMO The Increment Demonstration itself is an essential part of the Sprint Review, but it is not an end in itself. The highlight of the event is an in-depth conversation and collaboration between participants that enables productive adaptation and inspection.
-* The Scrum Team and key stakeholders invited by the Product Owner are present.
-* The Product Owner explains which Product Backlog items are "Complete" and which are not.
-* The Development Team discusses what went well during the Sprint, what problems were encountered and how these problems were addressed.
-* The Development Team presents the “Completed” work and answers questions about the Increment.
-* The Product Owner discusses the Product Backlog as is. If required, it envisages the likely completion date, taking into account the progress made so far.
-* The whole group discusses the next steps together. In this way, the Sprint Review provides a valuable contribution to the subsequent Sprint Planning.
-* An overview of how the market or potential use of the product may have changed and what is the most valuable thing to do in this situation.
-* Time, budget, potential opportunities and market conditions for the next expected product release are reviewed.
-* Make sure you clearly present the sprint goal. If there are people at the demo who don’t know anything about your product, take a few minutes to describe the product.
-* Don’t spend too much time preparing the demo, especially not on flashy presentations. Cut the crap out and just focus on demonstrating actual working code.
-* Keep a high pace, i.e. focus your preparations on making the demo fast-paced rather than beautiful.
-* Keep the demo on a business-oriented level. Leave out the technical details. Focus on “what did we do” rather than “how did we do it”.
-* If possible, let the audience try the product for themselves.
-* Don’t demonstrate a bunch of minor bug fixes and trivial features. Mention them but don’t demo them, since that generally takes too long and detracts focus from the more important stories.
-* The demonstration itself, without in-depth discussion, is of no value and may give a false image because we only focus on the part of the work that was successful, not on the Goal that was actually achievable in the Sprint.
-* Reiterate the purpose of the Sprint Review before you start. Make sure that people understand that the event is about gathering feedback and navigating complexity together, not ‘selling the product’ or ‘accepting done work’;
-* Ask members of the Development Team to pair up with stakeholders and inspect the increment together. Instead of having the developer demonstrate the Increment on a tablet, laptop or desktop, give the keyboard/device to the stakeholder and let them experiment under the guidance of the developer;
-* Avoid Powerpoint or screenshots as a means to inspect the state of the Increment. Clicking through working software really is the best way to validate assumptions and interpretations of developers, users and other stakeholders;
-* Make sure that all developers attend the Sprint Review. The Sprint Review is an ideal opportunity to gather feedback on the product as improved/extended/updated by developers during the Sprint. Best case, the Sprint Review acts as a great motivating event with stakeholders that are truly engaged with the progress of the Scrum Team and are eager to see and discuss the results;
-* Use active formats, don’t sit around a table looking at a screen. Use facilitation techniques (like Liberating Structures) to actively engage all participants. TheSprint Review should be a ‘feedback party’, not a Development Team going through a laundry list of ‘work completed’ while everyone else falls asleep. Use format such as 1-2-4-ALL, Shift & Share or a carousel to break down larger groups into rotating pairs of small groups. Use Impromptu Networking or What, So What, Now What after inspecting the Increment to explore next steps or offer suggestions for the Product Backlog;
-* Invite real users to the Sprint Review. These are the people that (will) actually use the product, and are most capable of determining if the product ‘works well’. Do try to avoid turning the Sprint Review into a ‘user acceptance test’ though;
-* Change the format. Vary the format of the Sprint Review based on context. Sometimes, it works best to set up different ‘market stalls’ where developers set up to highlight particular aspects of the product. Sometimes a central demonstration with a facilitated discussion afterwards works best. A Scrum Team should continuously search for the best way to gather feedback from stakeholders;
-* As part of the closing, ask participants what can be done to (further) improve the value of the Sprint Review based on how it went;
-* Invite participants with an e-mail, newsletter or personal invitation to attend, explaining why their presence is important;
-* Be open and transparent about undone work. Not all Scrum Trainers agree that sharing undone work is a good idea as it may create false expectations. But we feel that valuable insights can emerge from inspecting the work that was not completed. It may tell us something about impediments, bottlenecks or other issues. Focus on identifying these issues during the Sprint Review, but leave their resolution to the Sprint Retrospective;
-* The Sprint Review does not have to be the first stakeholder encounter with increment. The more time they have to try it out, the more valuable the feedback they give
-* The demonstration itself, without in-depth discussion, is of no value and may give a false image because we only focus on the part of the work that was successful, not on the Goal that was actually achievable in the Sprint.
-* During the Sprint Review, there should also be a clear answer to the question "How are we doing?" So the Product Owner should show the current roadmap, release plans, show how this Sprint influenced the date or scope of the next release. If the Product Owner has made a decision to go into production, now is the right time to inform Stakeholders when they can expect a new version.
-* In conclusion, the most important element of the Sprint Review is the in-depth discussion and cooperation between the Scrum Team and the Stakeholders.
-* The Increment Demo is important to spark discussion, but it is only one step in Sprint Review and is of no value in itself. So if you're calling the Sprint Review demo, I suggest you stop.
-* The fundamental goal of Sprint Review is to check and adjust the Product Backlog by collecting feedback and information in discussions with stakeholders.
-* Reiterate the purpose of the Sprint Review before you start. Make sure that people understand that the event is about gathering feedback and navigating complexity together, not ‘selling the product’ or ‘accepting done work’;
-* Ask members of the Development Team to pair up with stakeholders and inspect the increment together. Instead of having the developer demonstrate the Increment on a tablet, laptop or desktop, give the keyboard/device to the stakeholder and let them experiment under the guidance of the developer;
-* Make sure that all developers attend the Sprint Review. The Sprint Review is an ideal opportunity to gather feedback on the product as improved/extended/updated by developers during the Sprint. Best case, the Sprint Review acts as a great motivating event with stakeholders that are truly engaged with the progress of the Scrum Team and are eager to see and discuss the results;
-* Invite real users to the Sprint Review. These are the people that (will) actually use the product, and are most capable of determining if the product ‘works well’. Do try to avoid turning the Sprint Review into a ‘user acceptance test’ though;
-* Change the format. Vary the format of the Sprint Review based on context. Sometimes, it works best to set up different ‘market stalls’ where developers set up to highlight particular aspects of the product. Sometimes a central demonstration with a facilitated discussion afterwards works best. A Scrum Team should continuously search for the best way to gather feedback from stakeholders;
-* As part of the closing, ask participants what can be done to (further) improve the value of the Sprint Review based on how it went;
-* Invite participants with an e-mail, newsletter or personal invitation to attend, explaining why their presence is important;
-* Be open and transparent about undone work. Not all Scrum Trainers agree that sharing undone work is a good idea as it may create false expectations. But we feel that valuable insights can emerge from inspecting the work that was not completed. It may tell us something about impediments, bottlenecks or other issues. Focus on identifying these issues during the Sprint Review, but leave their resolution to the Sprint Retrospective;
-* The Product Owner should be available to the Team during the Sprint, so if he sees the product for the first time at the Review, we have a serious problem with communication and availability of the PO to the Team.
-* The Product Owner has the right to decide on:
-* Work continuation, that is, starting the next Sprint
-* Suspension of works when it turns out that the costs exceed the planned profits
-* Delivering the Product to all or selected customers, i.e. about the Release
-* Let's invite "level C", the Management Board, Directors when we close an important stage, add a key functionality, the product is ready for implementation or we are facing some important decision. Do not bother them with a meeting after each sprint, when often only a piece of functionality is ready, which is only a step towards the expected effect. And let's make sure that they get the invitation to the meeting in advance, so as not to face an undesirable situation when the time or even date of the review is adjusted to the free window of the Important Participant. If these stakeholders appear, the role of the Scrum Master is to ensure that the meeting does not take place in a rigid, tense atmosphere and does not turn into a confession or report, but retains a loose, informal character. The Scrum Master must also try to ensure that there are no more important and more important things at the meeting. It is very difficult, especially in companies with quite formal relationships, but necessary nonetheless.
-* Nowhere does it say that Sprint Review is intended to be the first stakeholder encounter with increment. The more time they have to try it out, the more valuable the feedback they give. Many teams send a link to the increment in the meeting invitation.
-* at the beginning of the event, state what the purpose of the Sprint Review is
-* Make sure everyone understands it - that the event is about gathering feedback and talking together about the product and Growth, not "selling a product" or "accepting work done."
-* ask members of the development team to “pair” with stakeholders and test the Increment together
-* Instead of showing Increment in the forum, give each stakeholder a keyboard / device and let them experiment under the guidance of a specific developer.
-* avoid a PowerPoint presentation or screenshots
-* Attempting to use Product Increment is the best way to validate the assumptions and interpretations of developers, users, and other stakeholders.
-* make sure all developers participate in the Sprint Review
-* The Sprint Review is the perfect opportunity to gather feedback on a product that has been improved / enhanced / updated by the developers during the Sprint.
-* invite real users
-* The result of the Sprint Review is an updated Product Backlog showing which items are likely to be scheduled for the next Sprint. In addition, the Product Backlog may generally be changed to take advantage of opportunities.
-* There will be Sprints in which you will not complete the planned work, in which you will fail for some reason. Agile and Scrum do not stigmatize people who make a mistake. The most important thing is that you always learn a lesson from each failure and think about what you can do differently in the next Sprint, better to minimize the risk of not completing tasks even more.
-Demonstrating the product in front of an audience often causes discussions and generates ideas on how to further develop the product to obtain the greatest possible value. Therefore, it is important that this meeting takes place before planning the next iteration
-A Good Review requires mutual trust. If the Team feels at risk, there is a risk of hiding mistakes and endless work. Therefore, the Scrum Master, apart from moderating the meeting, must take care of the atmosphere and sense of security of all participants.
+# SPRINT REVIEW IS NOT A SPRINT DEMO
+
+The Increment Demonstration is an essential aspect of the Sprint Review, but it should not be viewed as an endpoint. The highlight of this event is the in-depth dialogue and collaboration among participants, which fosters productive adaptation and inspection.
+
+- **Participants:** The Scrum Team and key stakeholders invited by the Product Owner should be present at the review.
+
+  
+- **Product Overview:** The Product Owner explains which Product Backlog items are considered "Complete" and which are not.
+
+  
+- **Development Team Insights:** The Development Team discusses what went well during the Sprint, the challenges faced, and how those challenges were addressed. They also present the “Completed” work and field any questions regarding the Increment.
+
+  
+- **Current Backlog Discussion:** The Product Owner assesses the current state of the Product Backlog and, if necessary, projects a likely completion date based on the progress made thus far.
+
+  
+- **Next Steps:** The entire group collaborates on determining the next steps, ensuring that the Sprint Review contributes significantly to the upcoming Sprint Planning.
+
+  
+- **Market Context:** An overview of potential market changes or product usage is provided, highlighting the most valuable actions to take in response to these developments.
+
+  
+- **Resource Review:** Time, budget, potential opportunities, and market conditions for the anticipated product release are reviewed.
+
+  
+- **Clear Sprint Goals:** Clearly present the sprint goal. If there are attendees unfamiliar with the product, take a few moments to explain it.
+
+  
+- **Focus on Functionality:** Avoid excessive preparation for the demo, especially with flashy presentations. Concentrate on showcasing actual working code and maintaining a high pace in the demonstration.
+
+  
+- **Business-Oriented Discussion:** Keep discussions business-focused by emphasizing "what we did" rather than "how we did it," and steer clear of unnecessary technical details.
+
+  
+- **Audience Engagement:** Whenever possible, allow the audience to try the product themselves.
+
+  
+- **Feature Highlighting:** Refrain from demonstrating a multitude of minor bug fixes or trivial features. While it's important to acknowledge them, detailed demonstrations can detract from more significant stories.
+
+  
+- **Value of Discussion:** Remember that the demonstration itself, without in-depth discussion, holds little value. It may create a skewed perception by emphasizing only the successful aspects of the work, rather than examining the achievable Sprint goals.
+
+  
+- **Clarifying Purpose:** Before starting, reiterate the purpose of the Sprint Review. Ensure attendees understand that the focus is on gathering feedback and navigating complexities together, rather than ‘selling the product’ or merely ‘accepting completed work.’
+
+  
+- **Stakeholder Engagement:** Encourage Development Team members to partner with stakeholders to inspect the Increment collaboratively. Instead of having developers perform the demo, allow stakeholders to take control and experiment under developer guidance.
+
+  
+- **Avoid Screens and PowerPoints:** Refrain from relying on PowerPoint presentations or screenshots for inspecting the Increment. Interacting with the working software is more effective for validating assumptions and interpretations.
+
+  
+- **Participation:** Ensure all developers attend the Sprint Review, as it is an ideal opportunity to gather feedback on the product enhancements made during the Sprint. This meeting should ideally foster engagement with stakeholders excited to see and discuss results.
+
+  
+- **Interactive Formats:** Utilize engaging formats; avoid a passive setting where participants simply view a screen. Implement facilitation techniques (like Liberating Structures) to actively involve everyone. Transform the Sprint Review into a ‘feedback party’ rather than a monotone rundown of completed tasks.
+
+  
+- **Include Real Users:** Invite actual users to provide valuable feedback, as they are best equipped to assess the product’s functionality. However, avoid transforming the Sprint Review into a mere ‘user acceptance test.’
+
+  
+- **Format Variation:** Adjust the Sprint Review format depending on context. Sometimes setting up different 'market stalls' where developers showcase specific product aspects works well, while other times a central demonstration followed by facilitated discussion may be more effective.
+
+  
+- **Closing Feedback:** At the conclusion of the meeting, ask participants for suggestions on how to enhance the value of future Sprint Reviews based on their experiences.
+
+  
+- **Effective Invitations:** Invite participants through emails, newsletters, or personal invitations, clearly articulating the significance of their presence.
+
+  
+- **Transparency About Undone Work:** While opinions vary among Scrum Trainers regarding the sharing of undone work, insights can emerge by discussing incomplete tasks. This can highlight impediments or bottlenecks, although their resolution should be left for the Sprint Retrospective.
+
+  
+- **Product Owner's Availability:** The Product Owner should be accessible to the Team throughout the Sprint. If they are seeing the product for the first time at the Review, it may indicate significant communication issues.
+
+  
+- **Decisions of the Product Owner:** The Product Owner has the authority to decide on:
+  
+  - Continuation of work, initiating the next Sprint.
+  
+  - Suspension of activities if costs exceed anticipated profits.
+  
+  - Delivering the Product to all or selected customers, related to Releases.
+
+  
+- **Engaging Higher Management:** Invite "level C" executives (e.g., Management Boards, Directors) to meetings at critical stages, such as adding key functionalities or when a product is ready for implementation. Avoid unnecessary meetings after each Sprint when often only incremental progress has been made. Ensure these invitations are sent in advance to prevent scheduling conflicts with important participants.
+
+  
+- **Building Trust:** A successful Sprint Review requires mutual trust. If the Team feels insecure, there may be tendencies to hide mistakes and prolong work. Therefore, the Scrum Master should not only moderate the meeting but also foster a safe and open atmosphere for all participants.
+
+  
+- **Feedback and Learning:** During the Sprint Review, the question "How are we doing?" should be addressed. The Product Owner should show the current roadmap, release plans, and how the Sprint impacts upcoming releases. If there's a decision to deploy to production, this is the right time to inform stakeholders when they can expect a new version.
+
+  
+In conclusion, the most crucial aspect of the Sprint Review is the in-depth discussion and collaboration between the Scrum Team and stakeholders. The Increment Demo is merely a catalyst for discussion, serving as one step in the entire Sprint Review process. Therefore, if you refer to the Sprint Review solely as a demo, consider reevaluating that terminology.
